@@ -8,7 +8,7 @@
 
 ホーム・通知・検索・リスト・フィードを横に並べて、タイムラインをまとめて追いかけられます。
 
-[![Version](https://img.shields.io/badge/version-0.5.0-1d9bf0?style=flat-square)](https://github.com/negi16/pompanodeck/releases/latest)
+[![Version](https://img.shields.io/badge/version-0.5.1-1d9bf0?style=flat-square)](https://github.com/negi16/pompanodeck/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078d4?style=flat-square)](#動作環境)
 [![Built with V](https://img.shields.io/badge/built%20with-V-5d87bf?style=flat-square&logo=v&logoColor=white)](https://vlang.io/)
 [![WebView2](https://img.shields.io/badge/UI-WebView2-0f6cbd?style=flat-square)](https://developer.microsoft.com/microsoft-edge/webview2/)
